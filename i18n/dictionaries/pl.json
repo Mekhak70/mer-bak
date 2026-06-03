@@ -1,0 +1,143 @@
+{
+  "nav": {
+    "home": "Strona główna",
+    "menu": "Menu",
+    "gallery": "Galeria",
+    "about": "O nas",
+    "contact": "Kontakt",
+    "reservation": "Rezerwacja",
+    "reserveTable": "Zarezerwuj stolik"
+  },
+  "hero": {
+    "title": "Autentyczna Kuchnia Ormiańska i Gruzińska w Warszawie",
+    "subtitle": "Doświadcz tradycyjnych smaków, ciepłej gościnności i niezapomnianych chwil.",
+    "reserveBtn": "Zarezerwuj stolik",
+    "menuBtn": "Zobacz menu",
+    "scrollDown": "Przewiń, aby odkryć"
+  },
+  "about": {
+    "sectionTitle": "Nasza Historia",
+    "title": "Smak Armenii i Gruzji",
+    "description": "W Mer Bak przynosimy bogate tradycje kulinarne Armenii i Gruzji do serca Warszawy. Nasze przepisy były przekazywane przez pokolenia, zachowując autentyczne smaki, które zachwycają rodziny od wieków.",
+    "tradition": "Tradycje Ormiańskie",
+    "traditionDesc": "Wielowiekowe przepisy przekazywane przez pokolenia",
+    "cuisine": "Kuchnia Gruzińska",
+    "cuisineDesc": "Autentyczne smaki z gór Kaukazu",
+    "family": "Rodzinna Atmosfera",
+    "familyDesc": "Ciepła gościnność w każdej chwili",
+    "ingredients": "Świeże Składniki",
+    "ingredientsDesc": "Lokalnie pozyskiwane, najwyższej jakości"
+  },
+  "dishes": {
+    "sectionTitle": "Dania Firmowe",
+    "title": "Kulinarne Arcydzieła",
+    "subtitle": "Odkryj nasze najbardziej lubiane dania, przygotowane z pasją i tradycją",
+    "khorovats": "Khorovats",
+    "khorovatsDesc": "Tradycyjne ormiańskie BBQ z delikatnym, marynowanym mięsem grillowanym do perfekcji",
+    "khinkali": "Chinkali",
+    "khinkaliDesc": "Gruzińskie pierogi z nadzieniem mięsnym i aromatycznym bulionem",
+    "khachapuri": "Chaczapuri",
+    "khachapuriDesc": "Gruziński chleb serowy z roztopionym serem i idealnie złocistą skórką",
+    "dolma": "Dolma",
+    "dolmaDesc": "Liście winogron nadziewane przyprawionym ryżem i mięsem, prawdziwy ormiański przysmak",
+    "ribs": "Żeberka z grilla",
+    "ribsDesc": "Wolno pieczone żeberka z tradycyjnymi przyprawami i domowymi sosami",
+    "potatoes": "Ziemniaki po Ormiańsku",
+    "potatoesDesc": "Chrupiące, przyprawione kawałki ziemniaków z firmowymi sosami"
+  },
+  "features": {
+    "sectionTitle": "Dlaczego My",
+    "title": "Doświadcz Doskonałości",
+    "authentic": "Autentyczne Przepisy",
+    "authenticDesc": "Tradycyjne przepisy z Armenii i Gruzji",
+    "premium": "Premium Składniki",
+    "premiumDesc": "Tylko najlepsze, najświeższe składniki",
+    "familyFriendly": "Przyjazny Rodzinom",
+    "familyFriendlyDesc": "Idealny na spotkania każdej wielkości",
+    "catering": "Usługi Cateringowe",
+    "cateringDesc": "Profesjonalny catering na Twoje wydarzenia",
+    "terrace": "Taras Zewnętrzny",
+    "terraceDesc": "Piękne doświadczenie jedzenia na świeżym powietrzu",
+    "staff": "Przyjazna Obsługa",
+    "staffDesc": "Ciepła, uważna obsługa zawsze"
+  },
+  "gallery": {
+    "sectionTitle": "Galeria",
+    "title": "Wizualna Podróż",
+    "subtitle": "Odkryj naszą restaurację, dania i niezapomniane chwile"
+  },
+  "reviews": {
+    "sectionTitle": "Opinie",
+    "title": "Co Mówią Nasi Goście",
+    "review1": "Najlepsze ormiańskie jedzenie, jakie kiedykolwiek jadłam poza Armenią. Chaczapuri było absolutnie boskie!",
+    "reviewer1": "Anna K.",
+    "review2": "Ukryty skarb Warszawy! Atmosfera przenosi Cię na Kaukaz. Gorąco polecam chinkali.",
+    "reviewer2": "Michał W.",
+    "review3": "Idealne na rodzinne spotkania. Obsługa sprawiła, że czuliśmy się jak honorowi goście w ich własnym domu.",
+    "reviewer3": "Elena S."
+  },
+  "cta": {
+    "title": "Gotowy na Niezapomniane Doświadczenie?",
+    "subtitle": "Zarezerwuj stolik już dziś i odkryj autentyczny smak Armenii i Gruzji",
+    "button": "Zarezerwuj Stolik"
+  },
+  "reservation": {
+    "sectionTitle": "Rezerwacja",
+    "title": "Zarezerwuj Stolik",
+    "subtitle": "Zarezerwuj miejsce na niezapomniane doświadczenie kulinarne",
+    "name": "Imię i Nazwisko",
+    "namePlaceholder": "Wpisz swoje imię",
+    "phone": "Numer Telefonu",
+    "phonePlaceholder": "+48 XXX XXX XXX",
+    "email": "Adres Email",
+    "emailPlaceholder": "twoj@email.com",
+    "date": "Data",
+    "datePlaceholder": "Wybierz datę",
+    "time": "Godzina",
+    "timePlaceholder": "Wybierz godzinę",
+    "guests": "Liczba Gości",
+    "guestsPlaceholder": "Wybierz liczbę gości",
+    "notes": "Specjalne Prośby",
+    "notesPlaceholder": "Wszelkie specjalne prośby lub wymagania dietetyczne...",
+    "submit": "Potwierdź Rezerwację",
+    "success": "Rezerwacja Potwierdzona!",
+    "successMessage": "Dziękujemy za rezerwację. Skontaktujemy się z Tobą wkrótce, aby potwierdzić."
+  },
+  "menu": {
+    "sectionTitle": "Nasze Menu",
+    "title": "Kulinarne Rozkosze",
+    "subtitle": "Poznaj nasze autentyczne ormiańskie i gruzińskie dania",
+    "all": "Wszystkie",
+    "appetizers": "Przystawki",
+    "salads": "Sałatki",
+    "soups": "Zupy",
+    "mainDishes": "Dania Główne",
+    "bbq": "BBQ",
+    "georgian": "Gruzińskie",
+    "armenian": "Ormiańskie",
+    "desserts": "Desery",
+    "drinks": "Napoje"
+  },
+  "contact": {
+    "sectionTitle": "Kontakt",
+    "title": "Skontaktuj się z Nami",
+    "subtitle": "Chętnie od Ciebie usłyszymy",
+    "address": "Adres",
+    "phone": "Telefon",
+    "email": "Email",
+    "hours": "Godziny Otwarcia",
+    "hoursValue": "Pon-Niedz: 12:00 - 22:00",
+    "callNow": "Zadzwoń Teraz",
+    "getDirections": "Wskazówki Dojazdu",
+    "reserveTable": "Zarezerwuj Stolik"
+  },
+  "footer": {
+    "description": "Autentyczna kuchnia ormiańska i gruzińska w sercu Warszawy. Doświadcz tradycyjnych smaków i ciepłej gościnności.",
+    "quickLinks": "Szybkie Linki",
+    "contactInfo": "Informacje Kontaktowe",
+    "openingHours": "Godziny Otwarcia",
+    "hours": "Poniedziałek - Niedziela",
+    "hoursValue": "12:00 - 22:00",
+    "copyright": "© 2024 Mer Bak Restaurant. Wszelkie prawa zastrzeżone."
+  }
+}

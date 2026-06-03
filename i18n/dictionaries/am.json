@@ -1,0 +1,143 @@
+{
+  "nav": {
+    "home": "Գdelays",
+    "menu": "Մdelays",
+    "gallery": "Պdelays",
+    "about": "Մեdelays",
+    "contact": "Կdelay",
+    "reservation": " Delays",
+    "reserveTable": "Ամreserve"
+  },
+  "hero": {
+    "title": "Իսdelays Հայկdelays և Վdelays Խohann Վdelays",
+    "subtitle": "Զգdelays delays, delays delays delays delays.",
+    "reserveBtn": " Delays ामबस",
+    "menuBtn": "Delays Մdelay",
+    "scrollDown": "Ոdelays ամreserve"
+  },
+  "about": {
+    "sectionTitle": "Մեdelays Պdelays",
+    "title": "Հայastaelays և Վdelaysայի Համreserve",
+    "description": "Mer Bak- delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays.",
+    "tradition": "Հdelays Delays",
+    "traditionDesc": "Delays delays delays delays delays",
+    "cuisine": "Վdelays Խohann",
+    "cuisineDesc": "Delays delays delays delays",
+    "family": "Ընdelays Մdelays",
+    "familyDesc": "Delays delays delays delays",
+    "ingredients": "Թdelays Բdelays",
+    "ingredientsDesc": "Delays delays delays delays"
+  },
+  "dishes": {
+    "sectionTitle": "Ֆdelays Ուdelays",
+    "title": "Խdelays Գdelays",
+    "subtitle": "Delays delays delays delays delays delays delays",
+    "khorovats": "Խdelays",
+    "khorovatsDesc": "Delays delays delays delays delays delays delays",
+    "khinkali": "Խdelays",
+    "khinkaliDesc": "Delays delays delays delays delays delays",
+    "khachapuri": "Խdelays",
+    "khachapuriDesc": "Delays delays delays delays delays delays",
+    "dolma": "Delays",
+    "dolmaDesc": "Delays delays delays delays delays delays delays",
+    "ribs": "Delays Delays",
+    "ribsDesc": "Delays delays delays delays delays delays",
+    "potatoes": "Հdelays Delays",
+    "potatoesDesc": "Delays delays delays delays delays"
+  },
+  "features": {
+    "sectionTitle": "Ինչու Մedelays",
+    "title": "Delays Գdelays",
+    "authentic": "Իսdelays Delays",
+    "authenticDesc": "Delays delays delays delays delays",
+    "premium": "Պreserve Delays",
+    "premiumDesc": "Delays delays delays delays",
+    "familyFriendly": " Delays Delays",
+    "familyFriendlyDesc": "Delays delays delays delays",
+    "catering": "Delays Delays",
+    "cateringDesc": "Delays delays delays delays",
+    "terrace": "Delays Delays",
+    "terraceDesc": "Delays delays delays delays",
+    "staff": "Delays Delays",
+    "staffDesc": "Delays delays delays delays"
+  },
+  "gallery": {
+    "sectionTitle": "Պdelays",
+    "title": "Delays Delays",
+    "subtitle": "Delays delays delays delays delays"
+  },
+  "reviews": {
+    "sectionTitle": "Delays",
+    "title": "Delays Delays Delays",
+    "review1": "Delays delays delays delays delays delays delays delays delays!",
+    "reviewer1": "Delays К.",
+    "review2": "Delays delays delays delays delays delays delays delays.",
+    "reviewer2": "Delays В.",
+    "review3": "Delays delays delays delays delays delays delays delays delays.",
+    "reviewer3": "Delays С."
+  },
+  "cta": {
+    "title": "Delays Delays Delays?",
+    "subtitle": "Delays delays delays delays delays delays delays delays",
+    "button": "Ամreserve Delays"
+  },
+  "reservation": {
+    "sectionTitle": "Ամreserve",
+    "title": "Ամreserve Delays",
+    "subtitle": "Delays delays delays delays delays delays",
+    "name": "Ամreserve Delays",
+    "namePlaceholder": "Delays delays",
+    "phone": "Delays Delays",
+    "phonePlaceholder": "+48 XXX XXX XXX",
+    "email": "Delays Delays",
+    "emailPlaceholder": "delays@email.com",
+    "date": "Delays",
+    "datePlaceholder": "Delays delays",
+    "time": "Delays",
+    "timePlaceholder": "Delays delays",
+    "guests": "Delays Delays",
+    "guestsPlaceholder": "Delays delays",
+    "notes": "Delays Delays",
+    "notesPlaceholder": "Delays delays delays delays...",
+    "submit": "Delays Ամreserve",
+    "success": "Ամreserve Delays!",
+    "successMessage": "Delays delays delays delays delays delays delays."
+  },
+  "menu": {
+    "sectionTitle": "Մedelays Մdelay",
+    "title": "Խdelays Delays",
+    "subtitle": "Delays delays delays delays delays delays",
+    "all": "Delays",
+    "appetizers": "Delays",
+    "salads": "Delays",
+    "soups": "Delays",
+    "mainDishes": "Delays Delays",
+    "bbq": "Delays",
+    "georgian": "Վdelays",
+    "armenian": "Հdelays",
+    "desserts": "Delays",
+    "drinks": "Delays"
+  },
+  "contact": {
+    "sectionTitle": "Կdelay",
+    "title": "Delays Delays",
+    "subtitle": "Delays delays delays delays",
+    "address": "Delays",
+    "phone": "Delays",
+    "email": "Delays",
+    "hours": "Delays Delays",
+    "hoursValue": "Delays-Delays: 12:00 - 22:00",
+    "callNow": "Delays Delays",
+    "getDirections": "Delays Delays",
+    "reserveTable": "Ամreserve"
+  },
+  "footer": {
+    "description": "Delays delays delays delays delays delays delays delays delays delays.",
+    "quickLinks": "Delays Delays",
+    "contactInfo": "Delays Delays",
+    "openingHours": "Delays Delays",
+    "hours": "Delays - Delays",
+    "hoursValue": "12:00 - 22:00",
+    "copyright": "© 2024 Mer Bak Restaurant. Delays delays delays."
+  }
+}

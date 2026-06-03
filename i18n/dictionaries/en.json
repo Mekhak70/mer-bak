@@ -1,0 +1,143 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "about": "About",
+    "contact": "Contact",
+    "reservation": "Reservation",
+    "reserveTable": "Reserve Table"
+  },
+  "hero": {
+    "title": "Authentic Armenian & Georgian Cuisine in Warsaw",
+    "subtitle": "Experience traditional flavors, warm hospitality and unforgettable moments.",
+    "reserveBtn": "Reserve a Table",
+    "menuBtn": "Explore Menu",
+    "scrollDown": "Scroll to explore"
+  },
+  "about": {
+    "sectionTitle": "Our Story",
+    "title": "A Taste of Armenia & Georgia",
+    "description": "At Mer Bak, we bring the rich culinary traditions of Armenia and Georgia to the heart of Warsaw. Our recipes have been passed down through generations, preserving the authentic flavors that have delighted families for centuries.",
+    "tradition": "Armenian Traditions",
+    "traditionDesc": "Centuries-old recipes passed through generations",
+    "cuisine": "Georgian Cuisine",
+    "cuisineDesc": "Authentic flavors from the Caucasus mountains",
+    "family": "Family Atmosphere",
+    "familyDesc": "Warm hospitality in every moment",
+    "ingredients": "Fresh Ingredients",
+    "ingredientsDesc": "Locally sourced, premium quality"
+  },
+  "dishes": {
+    "sectionTitle": "Signature Dishes",
+    "title": "Culinary Masterpieces",
+    "subtitle": "Discover our most beloved dishes, crafted with passion and tradition",
+    "khorovats": "Khorovats",
+    "khorovatsDesc": "Traditional Armenian BBQ with tender, marinated meats grilled to perfection",
+    "khinkali": "Khinkali",
+    "khinkaliDesc": "Georgian soup dumplings filled with spiced meat and aromatic broth",
+    "khachapuri": "Khachapuri",
+    "khachapuriDesc": "Georgian cheese bread with melted cheese and a perfect golden crust",
+    "dolma": "Dolma",
+    "dolmaDesc": "Grape leaves stuffed with seasoned rice and meat, a true Armenian delicacy",
+    "ribs": "Grilled Ribs",
+    "ribsDesc": "Slow-cooked ribs with traditional spices and homemade sauces",
+    "potatoes": "Armenian Potatoes",
+    "potatoesDesc": "Crispy seasoned potato wedges with signature dipping sauces"
+  },
+  "features": {
+    "sectionTitle": "Why Choose Us",
+    "title": "Experience Excellence",
+    "authentic": "Authentic Recipes",
+    "authenticDesc": "Traditional recipes from Armenia and Georgia",
+    "premium": "Premium Ingredients",
+    "premiumDesc": "Only the finest, freshest ingredients",
+    "familyFriendly": "Family Friendly",
+    "familyFriendlyDesc": "Perfect for gatherings of all sizes",
+    "catering": "Catering Services",
+    "cateringDesc": "Professional catering for your events",
+    "terrace": "Outdoor Terrace",
+    "terraceDesc": "Beautiful outdoor dining experience",
+    "staff": "Friendly Staff",
+    "staffDesc": "Warm, attentive service always"
+  },
+  "gallery": {
+    "sectionTitle": "Gallery",
+    "title": "Visual Journey",
+    "subtitle": "Explore our restaurant, dishes, and memorable moments"
+  },
+  "reviews": {
+    "sectionTitle": "Testimonials",
+    "title": "What Our Guests Say",
+    "review1": "The best Armenian food I have ever tasted outside of Armenia. The khachapuri was absolutely divine!",
+    "reviewer1": "Anna K.",
+    "review2": "A hidden gem in Warsaw! The atmosphere transports you to the Caucasus. Highly recommend the khinkali.",
+    "reviewer2": "Michał W.",
+    "review3": "Perfect for family gatherings. The staff made us feel like honored guests in their own home.",
+    "reviewer3": "Elena S."
+  },
+  "cta": {
+    "title": "Ready for an Unforgettable Experience?",
+    "subtitle": "Book your table today and discover the authentic taste of Armenia and Georgia",
+    "button": "Reserve Your Table"
+  },
+  "reservation": {
+    "sectionTitle": "Reservation",
+    "title": "Book Your Table",
+    "subtitle": "Reserve your spot for an unforgettable dining experience",
+    "name": "Full Name",
+    "namePlaceholder": "Enter your name",
+    "phone": "Phone Number",
+    "phonePlaceholder": "+48 XXX XXX XXX",
+    "email": "Email Address",
+    "emailPlaceholder": "your@email.com",
+    "date": "Date",
+    "datePlaceholder": "Select a date",
+    "time": "Time",
+    "timePlaceholder": "Select time",
+    "guests": "Number of Guests",
+    "guestsPlaceholder": "Select number of guests",
+    "notes": "Special Requests",
+    "notesPlaceholder": "Any special requests or dietary requirements...",
+    "submit": "Confirm Reservation",
+    "success": "Reservation Confirmed!",
+    "successMessage": "Thank you for your reservation. We will contact you shortly to confirm."
+  },
+  "menu": {
+    "sectionTitle": "Our Menu",
+    "title": "Culinary Delights",
+    "subtitle": "Explore our authentic Armenian and Georgian dishes",
+    "all": "All",
+    "appetizers": "Appetizers",
+    "salads": "Salads",
+    "soups": "Soups",
+    "mainDishes": "Main Dishes",
+    "bbq": "BBQ",
+    "georgian": "Georgian",
+    "armenian": "Armenian",
+    "desserts": "Desserts",
+    "drinks": "Drinks"
+  },
+  "contact": {
+    "sectionTitle": "Contact",
+    "title": "Get in Touch",
+    "subtitle": "We would love to hear from you",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Opening Hours",
+    "hoursValue": "Mon-Sun: 12:00 - 22:00",
+    "callNow": "Call Now",
+    "getDirections": "Get Directions",
+    "reserveTable": "Reserve Table"
+  },
+  "footer": {
+    "description": "Authentic Armenian & Georgian cuisine in the heart of Warsaw. Experience traditional flavors and warm hospitality.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "openingHours": "Opening Hours",
+    "hours": "Monday - Sunday",
+    "hoursValue": "12:00 - 22:00",
+    "copyright": "© 2024 Mer Bak Restaurant. All rights reserved."
+  }
+}
