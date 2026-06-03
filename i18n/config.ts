@@ -7,7 +7,7 @@ export const localeNames: Record<Locale, string> = {
   en: 'English',
   pl: 'Polski',
   ru: 'Русский',
-  am: 'Հայdelays',
+  am: 'Հայերեն',
 };
 
 export const localeFlags: Record<Locale, string> = {
